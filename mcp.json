@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "apify-sg-salary-benchmark-api": {
+      "url": "https://mcp.apify.com/?actors=structlabs/sg-salary-benchmark-api"
+    }
+  }
+}
